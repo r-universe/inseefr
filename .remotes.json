@@ -14,7 +14,7 @@
   {
     "package": "rjd3toolkit",
     "url": "https://github.com/rjdverse/rjd3toolkit",
-    "via": ["rjd3production"],
+    "via": ["rjd3production", "rjd3providers"],
     "from": "rjd3production"
   },
   {
